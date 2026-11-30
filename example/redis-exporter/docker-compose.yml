@@ -14,7 +14,7 @@ services:
       metriclens_RETENTION: 15m
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     expose:
       - "6379"
     labels:
@@ -34,7 +34,7 @@ services:
       metriclens.path: "/metrics"
 
   traffic:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     depends_on:
       - redis
     command:
