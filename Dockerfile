@@ -26,7 +26,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/metricl
 RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/metriclensctl ./cmd/metriclensctl
 
 # --- Stage 3: certificate bundle for the scratch runtime ---
-FROM alpine:3.24 AS certs
+FROM alpine:3.25 AS certs
 
 RUN apk add --no-cache ca-certificates
 
